@@ -271,3 +271,32 @@ g) Subnetmask
 
 ![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/Netmask_9.png)
 
+**10. 192.168.15.1**
+
+a) Host seluruh
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/Jumlah%20host_10.png)
+
+b) Network
+
+   192.168.15.0
+
+c) Broadcast
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/BC_10.png)
+
+d) Range
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/Range_10.png)
+
+e) Host Min dan Host Max
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/Host%20min%26max_10.png)
+
+f) Host Aktif
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/h.aktif_10.png)
+
+g) Subnetmask
+
+![](https://github.com/MuhammadHafidz01/Prakerin_Online/blob/main/Netmask_10.png)
