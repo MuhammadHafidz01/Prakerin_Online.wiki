@@ -5,7 +5,6 @@ Kali ini saya akan menjelaskan langkah-langkah konfigurasi Virtual host pada Deb
 1. Login pada debian menggunakan username dan password kalian.
 
 2. Update repository terlebih dahulu jika belum, lalu install apache 2 menggunakan perintah ***apt-get update install apache2*** dan ketik "y" lalu enter.
-
 ![](https://github.com/MuhammadHafidz01/Virtual-Host/blob/main/Screenshot_4.png) 
 
 3. Jika sudah terinstall cek pada browser kalian (chrome/opera/uc browser/dll) dengan memasukan IP yang kalian gunakan di debian.
