@@ -80,5 +80,85 @@ Contoh :
 ***
 **PRAKTEK PADA DEBIAN**
 
+* Chmod (Change mode)
 
+Chmod berfungsi untuk mengubah permission suatu file/direktori.
+
+Langkah-langkah konfigurasi : 
+
+1. Buat user baru yang akan berperan sebagai other untuk menguji.
+
+![Screenshot_4](https://user-images.githubusercontent.com/75656539/106118143-5edd3780-6186-11eb-8ed4-d10cab94f03f.png)
+
+> Untuk membuat user kalian harus masuk ke root terlebih dahulu menggunakan command ***su***.
+ 
+2. Buat direktori baru dengan user yang berperan sebagai owner menggunakan command ***mkdir nama***. Lalu cek menggunakan perintah ***ls -lah***.
+
+![Screenshot_6](https://user-images.githubusercontent.com/75656539/106118637-e7f46e80-6186-11eb-870d-b962a8d6281a.png)
+
+Disini bisa dilihat, direktori memiliki symbol **drwxr-xr-x** yang berarti :
+
+(d) = jenis file berupa direktori.
+
+(rwx) = permission owner berupa read, write dan execute.
+
+(r-x) = permission group berupa read dan execute.
+
+(r-x) = permission other berupa read dan execute.
+
+3. Masuk ke direktori tersebut menggunakan command ***cd namadirektori***.
+
+![Screenshot_7](https://user-images.githubusercontent.com/75656539/106119276-94365500-6187-11eb-9a91-6c5275e43f13.png)
+
+4. Buat sebuah file menggunakan command ***touch nama.txt***. Lalu periksa menggunakan command ***ls -lah***.
+
+![Screenshot_8](https://user-images.githubusercontent.com/75656539/106119423-c778e400-6187-11eb-9fa1-5fe59147bbcd.png)
+
+5. Gunakan user yang tadi sudah dibuat menggunakan command ***su nama***. Dan buatlah sebuah file menggunakan command ***touch nama.txt***.
+
+![Screenshot_9](https://user-images.githubusercontent.com/75656539/106119809-30605c00-6188-11eb-9b3c-de7087505dbc.png)
+
+*Permission denied* yang berarti other tidak memiliki permission untuk membuat/mengedit file.
+
+6. Gunakan kembali user kalian yang berperan sebagai owner dan keluar dari direktori yang kalian buat dengan command ***cd ..***.
+
+![Screenshot_10](https://user-images.githubusercontent.com/75656539/106120256-bda3b080-6188-11eb-83dc-9fef347f4ef9.png)
+
+7. Gunakan command ***chmod -R 757 namadirektori*** lalu periksa menggunakan command ***ls -lah***.
+
+![Screenshot_11](https://user-images.githubusercontent.com/75656539/106120421-f3489980-6188-11eb-9de7-f079fb7df99c.png)
+
+8. Gunakan lagi user yang berperan sebagai other, lalu masuk ke direktori yang dibuat.
+
+9. Buat kembali file yang tadi gagal. Lalu periksa menggunakan command ***ls -lah***.
+
+![Screenshot_12](https://user-images.githubusercontent.com/75656539/106120574-1ffcb100-6189-11eb-844a-c97dd55456ee.png)
+
+10. Selamat kalian sudah berhasil melakukan konfigurasi chmod 👍 💯 
+
+*Chgrp (Change group)
+
+Chgrp berfungsi untuk mengubah kepemilikan group.
+
+Langkah-langkah konfigurasi : 
+
+1. Buat sebuah direktori menggunakan command ***mkdir nama***.
+
+![Screenshot_16](https://user-images.githubusercontent.com/75656539/106122282-1d9b5680-618b-11eb-9249-053141bdf311.png)
+
+Setelah di cek, kepemilikan direktori yang dibuat adalah root.
+
+2. Buat sebuah group menggunakan perintah ***/usr/sbin/addgroup nama***.
+
+![Screenshot_13](https://user-images.githubusercontent.com/75656539/106122404-428fc980-618b-11eb-8df1-241d288a7706.png)
+
+3. Tambahkan user yang telah dibuat kedalam group yang telah dibuat.
+
+![Screenshot_14](https://user-images.githubusercontent.com/75656539/106122731-9ac6cb80-618b-11eb-8e22-db4ad17355b5.png)
+
+4. Ubah kepemilikan group pada direktori yang telah dibuat menggunakan command ***chgrp namagroup lokasi direktori***.
+
+![Screenshot_17](https://user-images.githubusercontent.com/75656539/106122951-e6797500-618b-11eb-818b-00ad1872b015.png)
+
+Setelah dicek, kepemilikan group direktori telah berubah menjadi group yang telah dibuat.
 
