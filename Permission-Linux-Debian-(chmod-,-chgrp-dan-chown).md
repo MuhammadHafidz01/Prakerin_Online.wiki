@@ -162,3 +162,24 @@ Setelah di cek, kepemilikan direktori yang dibuat adalah root.
 
 Setelah dicek, kepemilikan group direktori telah berubah menjadi group yang telah dibuat.
 
+* Chown (Change owner)
+
+Chown berfungsi untuk mengubah kepemilikan owner sebuah file atau direktori.
+
+Langkah-langkah konfigurasi : 
+
+1. Cek owner direktori tadi.
+
+![Screenshot_19](https://user-images.githubusercontent.com/75656539/106123829-00678780-618d-11eb-9cc1-7a8374612de6.png)
+
+2. Karena owner direktori tersebut adalah root maka kita gunakan user root dengan command ***su***.
+
+![Screenshot_20](https://user-images.githubusercontent.com/75656539/106124072-46bce680-618d-11eb-9a33-4e26f32cd50d.png)
+
+3. Ubah owner direktori tersebut dengan perintah ***chown namauser namadirektori***.
+
+![Screenshot_21](https://user-images.githubusercontent.com/75656539/106124184-63591e80-618d-11eb-8b88-7cdd6c936ff6.png)
+
+Setelah dicek, owner direktori telah berubah.
+
+Selamat belajar 👍 👍 💯 
