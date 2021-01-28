@@ -50,10 +50,35 @@ Contoh dengan chmod 771 :
 
 Symbol operation
 
-----------------
 
 (-) Symbol + berfungsi untuk menambahkan permission suatu file/direktori.
 
-(-) Symbol - berfungsi untuk mengurangi permission suatu file/direktori.
+(-) Symbol - berfungsi untuk menghapus permission suatu file/direktori.
 
-(-) Symbol = berfungsi untuk menambahkan dan men
+(-) Symbol = berfungsi untuk menambahkan dan meniban/replace permission suatu file/direktori.
+
+Symbol class
+
+(-) Symbol u untuk user/owner.
+
+(-) Symbol g untuk group.
+
+(-) Symbol o untuk other.
+
+(-) Symbol a untuk semua kelas (owner, group dan other).
+
+Contoh : 
+
+1. Symbol u + r berfungsi menambahkan permission read pada user/owner.
+
+2. Symbol g + w berfungsi menambahkan permission write pada group.
+
+3. Symbol o - w berfungsi menghapus permission write pada other.
+
+4. Symbol a = rx berfungsi menambahkan permission read dan execute pada semua kelas (owner, group dan other).
+
+***
+**PRAKTEK PADA DEBIAN**
+
+
+
